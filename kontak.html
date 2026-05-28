@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Medical Center</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">
+            <i class="fas fa-heartbeat"></i>
+            Medical Center
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="layanan.html">Layanan</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact">
+
+    <div class="contact-content">
+
+        <div class="contact-info">
+
+            <h3>Hubungi Kami</h3>
+
+            <p>📞 +62 895 0631 6661</p>
+
+            <p>📧 info@medicalcenter.co.id</p>
+
+            <p>📍 Makassar, Sulawesi Selatan</p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h3>Buat Janji Temu</h3>
+
+            <form>
+
+                <input type="text" placeholder="Nama Lengkap" required>
+
+                <input type="tel" placeholder="Nomor Telepon" required>
+
+                <input type="email" placeholder="Email" required>
+
+                <textarea placeholder="Pesan"></textarea>
+
+                <button type="submit" class="btn-primary">
+                    Kirim
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+document.querySelector('form').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    alert('Pesan berhasil dikirim!');
+    this.reset();
+});
+</script>
+
+<footer>
+    <p>&copy; 2026 Medical Center | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
